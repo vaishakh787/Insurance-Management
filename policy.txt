@@ -4,8 +4,8 @@ Policy ID: POL1001
 
 Policy Type: Health Insurance
 
-Policy Duration: 1 Year
+Policy Duration: 2 Year
 
-Coverage Amount: 500000
+Coverage Amount: 1000000
 
 Policy Status: Active
